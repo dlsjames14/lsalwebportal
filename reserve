@@ -1,0 +1,6 @@
+$check_isActive_sql = "SELECT * FROM student_fee_tbl WHERE isActive = 1";
+    $isActiveresult = $conn->query($check_isActive_sql);
+
+    if ($isActiveresult->num_rows > 0) {
+        $error_message = "Error: Only one active student fee can exist at a time.";
+    } else {

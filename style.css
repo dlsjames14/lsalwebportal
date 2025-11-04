@@ -1,0 +1,102 @@
+body {
+    background-color: #F5FBFF;
+}
+.top-bar {
+    background-color: #1E3F66;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 0 20px;
+}
+.top-bar .username {
+    font-size: 20px;
+    font-weight: bold;
+}
+.top-right-info {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    color: white;
+    font-size: 18px;
+}
+.logo {
+    background: url(images/schoollogo.png); 
+    position: absolute; 
+    width: 120px;
+    height: 120px;
+    top: 35px ; 
+    left: 80px;
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+}
+.sidebar {
+    height: 100%;
+    width: 295px;
+    position: fixed;
+    top: 0px;
+    left: 0;
+    background-color: #528AAE;
+    padding: 166px 0;
+    transition: all 0.5s ease;
+}
+.sidebar a {
+    padding: 13px 30px;
+    text-align: left;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+}
+.sidebar a:hover {
+    background-color: #BDD5E7;
+    box-sizing: border-box;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+    color: #1E3F66;
+}
+.sidebar a.active {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #BDD5E7;
+    color: #1E3F66;
+    box-sizing: border-box;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+.submenu {
+    display: none;
+    list-style: none; 
+    padding-left: 0; 
+}
+.nav-item:hover .submenu {
+    display: block;
+}
+.arrow {
+    margin-left: 15px;
+}
+.arrow i {
+    font-size: 0.8rem; 
+}
+.content {
+    margin-left: 260px;
+    padding: 20px;
+}
+.btn-custom-size {
+    font-size: 1.0rem;
+}
+.table {
+    margin-top: 10px; 
+    margin-left: 10px; 
+    width: 100%; 
+    font-size: 18px; 
+    vertical-align: middle;
+}
+th {
+    height: 50px; 
+    vertical-align: middle; 
+}

@@ -1,0 +1,84 @@
+<?php
+include("db-connect.php");
+
+if (isset($_POST['editemployeebtn'])) {
+    $Employee_id = $_POST['Employee_id'];
+}
+
+$query = "SELECT * FROM `payroll_employee_details_tbl` WHERE Employee_id='" . $_GET["id"] . "'";
+$query_run = mysqli_query($conn, $query);
+
+if (mysqli_num_rows($query_run) > 0) {
+    foreach ($query_run as $Employee) {
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln School Payroll</title>
+    <link href="payroll_css.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="paneltophomepage">
+    <h1 class="lincolnschoolofartsandlanguages">Lincoln School Payroll</h1>
+</div>
+<div class="whitepaneltop">
+    <h1 class="pagelabel">EMPLOYEE DETAILS</h1>
+</div>
+<div class="panelside">
+    <div class="blacklinecontainer">
+        <hr class="blackline">
+    </div>
+    <img src="images/schoollogo.png" alt="Lincoln School of Arts and Languages" class="SchoolLogo" name="SchoolLogo">
+    <a href="http://localhost/CapstoneLSAL/payroll_home.php">
+        <button class="mainUISM" name="home" type="Submit">HOME</button>
+    </a>
+    <a href="payroll_employee_table.php">
+        <button class="mainUIF" name="employee table" type="Submit">EMPLOYEE TABLE</button>
+    </a>
+    <a href="payroll_payslip_records.php">
+        <button class="mainUIC" name="payslip records" type="Submit">PAYSLIP RECORDS</button>
+    </a>
+    <a href="#.php">
+        <button class="mainUII" name="log out" type="Submit">LOG OUT</button>
+    </a>
+</div>
+</div>
+</div>
+<div class="panelbody">
+    <h2 class="employeeIDtxt">ID</h2>
+    <input class="employeeID" type="text" name="CashierID" value="<?php echo $Employee['Employee_id'];?>" readonly>
+    <h2 class="nameofemployeetxt">Name of Employee</h2>
+    <input class="nameofemployee" type="text" name="CashierID" value="<?php echo $Employee['employee_firstname'] . ' ' . $Employee['employee_middlename'] . ' ' . $Employee['employee_lastname'];?>" readonly>
+    <h2 class="positiontxt">Position</h2>
+    <input class="position" type="text" name="CashierID" value="<?php echo $Employee['employee_position'];?>" readonly>
+    <h2 class="employeenotxt">Employee No.</h2>
+    <input class="employeeno" type="text" name="CashierID" value="<?php echo $Employee['employee_number'];?>" readonly>
+    <h2 class="statustxt">Status</h2>
+    <input class="status" type="text" name="CashierID" value="<?php echo $Employee['employee_status'];?>" readonly>
+    <h2 class="bassicsalaryprtxt">Basic Salary(Per Hour)</h2>
+    <input class="bassicsalarypr" type="text" name="CashierID" value="<?php echo $Employee['employee_BSP'];?>" readonly>
+    <h2 class="ssstxt">SSS</h2>
+    <input class="sss" type="text" name="CashierID" value="<?php echo $Employee['employee_sss'];?>" readonly>
+    <h2 class="ectxt">EC</h2>
+    <input class="ec" type="text" name="CashierID" value="<?php echo $Employee['employee_ec'];?>" readonly>
+    <h2 class="pagibigtxt">Pagibig</h2>
+    <input class="pagibig" type="text" name="pagibig" value="<?php echo $Employee['employee_pagibig'];?>" readonly>
+    <h2 class="philhealthtxt">Phil Health</h2>
+    <input class="philhealth" type="text" name="philhealth" value="<?php echo $Employee['employee_phil_health'];?>" readonly>
+    <a href="payroll_edit_employee.php?id=<?= $Employee['Employee_id']; ?>">
+        <button class="editemployeebtn" name="editemployeebtn" type="Submit">EDIT</button>
+    </a>
+    <a href="payroll_create_payslip.php?id=<?= $Employee['Employee_id']; ?>">
+        <button class="createpayslipbtn" name="createpayslipbtn" type="Submit">Create employee payslip</button>
+    </a>
+</div>
+<div class="payslipdiv">
+</div>
+</body>
+</html>
+<?php
+    }
+}
+?>

@@ -1,0 +1,176 @@
+.paneltophomepage {
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 60px; 
+    background-color: #0508b6;
+    z-index: 10;  
+  }
+  .lincolnschoolofartsandlanguages {
+    margin-top: 12px;
+  }
+  .SchoolLogo {
+    position: fixed;
+    left: 45px;
+    top: 55px;
+    width: 200px;
+    height: 200px;
+    background-color: transparent;
+    color: #FFFFFF;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    transition: transform 0.3s ease; 
+    }
+    .lincolnschoolofartsandlanguages {
+    color: #FFFFFF;
+    position: fixed;
+    left: 10px;
+    top: -10px;
+    z-index: 2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+.whitepaneltop {
+    position: fixed; 
+    top: 60px; 
+    left: 300px; 
+    width: 100%; 
+    height: 100px; 
+    background-color: #ffffff;
+    z-index: 10;  
+}
+.pagelabel {
+    color: #000000;
+    position: fixed;
+    left: 350px;
+    top: 80px;
+    z-index: 2;
+    font-size: 35px;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5); 
+}
+.panelside {
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 300px; 
+    height: 100%; 
+    background-color: #4F65F4; 
+    z-index: 2;
+  }
+  .blackline {
+    border: none;
+    position: absolute;
+    top: 230px;
+    left: 50px;
+    width: 200px;
+    height: 1px;
+    background-color: rgb(37, 35, 35);
+  }
+  .blacklinecontainer {
+    position: relative;
+    height: 80px;
+    top: 50px;
+    }
+.mainUISM {
+    position: relative;
+    left: 25px;
+    top: 250px;
+    width: 250px;
+    height: 40px;
+    border-radius: 40px;
+    background-color: #fff;
+    border-width: 1px;
+    cursor: pointer;
+    font: bolder;
+    font-size: small;
+    color: #3245c2;
+  }
+  .mainUISM:hover {
+    background-color: rgb(218, 218, 218);
+    color: black;
+  }
+.mainUIF {
+  position: relative;
+  left: 25px;
+  top: 275px;
+  width: 250px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: #fff;
+  border-width: 1px;
+  cursor: pointer;
+  font: bolder;
+  font-size: small;
+  color: #3245c2;
+}
+.mainUIF:hover {
+  background-color: rgb(218, 218, 218);
+  color: black;
+}
+.mainUIC {
+  position: relative;
+  left: 25px;
+  top: 300px;
+  width: 250px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: #fff;
+  border-width: 1px;
+  cursor: pointer;
+  font: bolder;
+  font-size: small;
+  color: #3245c2;
+}
+.mainUIC:hover {
+  background-color: rgb(218, 218, 218);
+  color: black;
+}
+.mainUII {
+  position: relative;
+  left: 25px;
+  top: 325px;
+  width: 250px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: #fff;
+  border-width: 1px;
+  cursor: pointer;
+  font: bolder;
+  font-size: small;
+  color: #3245c2;
+}
+.mainUII:hover {
+  background-color: rgb(218, 218, 218);
+  color: black;
+}
+/* panel body*/
+.Schoolbackround {
+    position: fixed;
+    left: 300px;
+    top: 150px;
+    width: 1800px;
+    height: 900px;
+    background-color: transparent;
+    color: #FFFFFF;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    transition: transform 0.3s ease; 
+    }
+    .content {
+      margin-left: 240px;
+      padding: 20px;
+      margin-top: -15px;
+    }
+    .table {
+        margin-top: 150px;
+        margin-left: 30px; 
+        width: 60%; 
+        font-size: 15px;
+    }
+    .form {
+        margin-top: 110px;
+        margin-left: 30px; 
+    }

@@ -1,0 +1,219 @@
+/* Reset some default browser styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease-in-out; /* Smooth transitions for all elements */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: url('/CAPSTONE/LSALPX/blue%20news%20bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    color: #333; /* Ensure good readability */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    opacity: 0.95; /* Slightly transparent */
+    transform: scale(1); /* Default scale */
+}
+
+.container:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: scale(1.02); /* Slightly larger scale on hover */
+    opacity: 1; /* Full opacity on hover */
+}
+
+.news-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px auto; /* Specific margin for news content */
+    width: 90%;
+    max-width: 1200px;
+}
+
+.news-container:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transform: scale(1.03);
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f8f8f8; /* Slightly off-white for better visibility */
+    transition: border-color 0.3s ease-in-out;
+}
+
+input[type="text"]:focus, textarea:focus {
+    border-color: #0056b3; /* Change border color on focus */
+    box-shadow: 0 0 8px rgba(0,86,179,0.25); /* Soft glow effect */
+}
+
+button {
+    background-color: #007bff; /* Bootstrap primary blue */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+@media screen and (max-width: 768px) {
+    .container, .news-container {
+        width: 98%;
+        padding: 15px;
+    }
+}
+
+
+h2, h3 {
+    color: #333;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #5C7AEA; /* A pleasant blue */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #4868d7;
+}
+
+button.btn-delete {
+    background-color: #f44336; /* Red */
+}
+
+button.btn-delete:hover {
+    background-color: #d32f2f;
+}
+
+table {
+    width: 100%; /* Full width within the container */
+    margin: 20px 0; /* Top and bottom margin for better separation from other elements */
+    border-collapse: collapse;
+    background-color: #ffffff; /* Ensured background contrast against rounded container */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for the table */
+    border-radius: 10px; /* Rounded corners for the table */
+}
+
+th, td {
+    text-align: left;
+    padding: 12px 20px; /* More generous padding for a better visual spacing */
+}
+
+th {
+    background-color: #0921adcc; /* Consistent theme color for headers */
+    color: white;
+    font-size: 16px; /* Larger font for headers */
+}
+
+tr:hover {
+    background-color: #aabdf8ad; /* Very light for hover, para di masakit sa imong eyes */
+}
+
+/* Additional styles based on your requirements */
+
+.header-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Adjust based on preference */
+    gap: 20px;
+}
+
+.news-item-title {
+    color: #c8c4ddfa;
+    font-weight: bold;
+    font-size: 30px; /* Larger font size for the title */
+    margin-bottom: 15px; /* Space between title and content */
+}
+
+.news-item-content {
+    font-size: 16px; /* Slightly larger text for readability */
+    line-height: 1.5; /* Improved line height for reading comfort */
+}
+
+/* Dynamic sizing based on post date */
+.news-item.recent {
+    font-size: 18px;
+    padding: 20px; /* Larger padding for more recent news */
+}
+
+.news-item.older {
+    font-size: 16px;
+    padding: 15px; /* Smaller padding for older news */
+}
+
+
+.news-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.date-posted {
+    color: #666;
+    font-size: 0.85em;
+    margin-top: 10px;
+}
+
+/* Ensure full-width header and background setup */
+body, html {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: url('/CAPSTONE/LSALPX/blue news bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+.news-container {
+    background: rgba(255, 255, 255, 0.856);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(1, 10, 61, 0.664);
+    margin-top: 20px; /* Space from header */
+}
+

@@ -1,0 +1,339 @@
+.backroundimglogin {
+  position: fixed;
+  left: 0px;  
+  width: 100% ;
+  height: 100%;
+  top: 0px;
+}
+.loginalogin1 {
+  width: 50px;
+  padding: 20 5px;
+  height: 50px;
+  font-size: 16px;
+  border: none;
+  background: none;
+  outline: none;
+  background-color: transparent;
+  border-radius: 10px;
+}
+.loginalogin1 img{
+  position: fixed; 
+  width: 9%; 
+  height: 10%; 
+  top: 0;
+  left: 0;
+}
+.Schoolimg {
+  position: fixed;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+}
+/*Paneltop*/
+.paneltophomepage {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 110px; 
+  background-color: #0508b6;
+
+}
+.SchoolLogo {
+  position: fixed;
+  left: 30px;
+  top: 1px;
+  width: 100px;
+  height: 100px;
+  background-color: transparent;
+  color: #FFFFFF;
+  cursor: pointer;
+  z-index: 99999;
+  border: none;
+  transition: transform 0.3s ease; 
+  }
+  .lincolnschoolofartsandlanguages {
+  color: #FFFFFF;
+  position: fixed;
+  left: 150px;
+  top: 15px;
+  z-index: 2;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  }
+.Hamburger {
+  position: fixed;
+  left: 1850px;
+  top: 10px;
+  width: 100px;
+  height: 100px;
+  background-color: transparent;
+  color: #FFFFFF;
+  cursor: pointer;
+  z-index: 99999;
+  border: none;
+  transition: transform 0.3s ease; 
+  }
+  .Menutxt {
+    color: #FFFFFF;
+    position: fixed;
+    left: 1940px;
+    top: 19px;
+    z-index: 2;
+    text-shadow: #000000;
+    }
+  .closeicon_a_home_menu {
+    position: fixed;
+    left: 1770px;
+    top: 23px;
+    width: 65px;
+    height: 65px;
+    background-color: transparent;
+    color: #FFFFFF;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    transition: transform 0.3s ease; 
+    }
+
+  /*Panel SideBar*/
+  .panelsidebarhomepage {
+    position: fixed; 
+    top: 110px; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    opacity: .9;
+    background-color: #0508b6;
+  
+  }
+  .a_about_us {
+    position: fixed;
+    left: 50px;
+    top: 160px;
+    width: 200px;
+    height: 60px;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-family: Canela Deck Web;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    white-space: nowrap;
+    font-size: 46px;
+    transition: transform 0.1s ease; 
+    }
+    .a_about_us:hover {
+    transform: scale(1.1);
+    }
+    .a_news {
+      position: fixed;
+      left: 10px;
+      top: 250px;
+      width: 200px;
+      height: 60px;
+      background-color: transparent;
+      color: #FFFFFF;
+      font-weight: bold;
+      font-family: Canela Deck Web;
+      cursor: pointer;
+      z-index: 99999;
+      border: none;
+      font-size: 46px;
+      transition: transform 0.1s ease; 
+      }
+      .a_news:hover {
+      transform: scale(1.1);
+      }
+      .a_events {
+    position: fixed;
+    left: 25px;
+    top: 340px;
+    width: 200px;
+    height: 60px;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-family: Canela Deck Web;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    white-space: nowrap;
+    font-size: 46px;
+    transition: transform 0.1s ease; 
+    }
+    .a_events:hover {
+    transform: scale(1.1);
+    }
+    .a_facilities {
+      position: fixed;
+      left: 45px;
+      top: 430px;
+      width: 200px;
+      height: 60px;
+      background-color: transparent;
+      color: #FFFFFF;
+      font-weight: bold;
+      font-family: Canela Deck Web;
+      cursor: pointer;
+      z-index: 99999;
+      border: none;
+      font-size: 46px;
+      transition: transform 0.1s ease; 
+      }
+      .a_facilities:hover {
+      transform: scale(1.1);
+      }
+      .a_internationalization {
+    position: fixed;
+    left: 50px;
+    top: 520px;
+    width: 200px;
+    height: 60px;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-family: Canela Deck Web;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    font-size: 46px;
+    transition: transform 0.1s ease; 
+    }
+    .a_internationalization:hover {
+    transform: scale(1.1);
+    }
+    .a_alumni {
+      position: fixed;
+      left: 30px;
+      top: 610px;
+      width: 200px;
+      height: 60px;
+      background-color: transparent;
+      color: #FFFFFF;
+      font-weight: bold;
+      font-family: Canela Deck Web;
+      cursor: pointer;
+      z-index: 99999;
+      border: none;
+      font-size: 46px;
+      transition: transform 0.1s ease; 
+      }
+      .a_alumni:hover {
+      transform: scale(1.1);
+      }
+      /*Panel down Bar*/
+  .paneldownbarhomepage {
+    position: fixed; 
+    top: 870px; 
+    left: 0; 
+    width: 100%; 
+    height: 100px; 
+    background-color: #03045E;
+  
+  }
+  .facebook_a_home_menu {
+    position: fixed;
+    left: 180px;
+    top: 890px;
+    width: 65px;
+    height: 65px;
+    background-color: transparent;
+    color: #FFFFFF;
+    cursor: pointer;
+    z-index: 99999;
+    border: none;
+    transition: transform 0.3s ease; 
+    }
+    .instagram_a_home_menu {
+      position: fixed;
+      left: 300px;
+      top: 890px;
+      width: 65px;
+      height: 65px;
+      background-color: transparent;
+      color: #FFFFFF;
+      cursor: pointer;
+      z-index: 99999;
+      border: none;
+      transition: transform 0.3s ease; 
+      }
+      .LSALvid {
+        top: 200px;
+     }
+     /*panel mid*/
+
+      .aboutlincoln1 {
+        position: fixed;
+        left: 450px;
+        top: 680px;
+        width: 200px;
+        height: 60px;
+        color: #242424;
+        font-weight: bold;
+        font-family: sans-serif;
+        cursor: pointer;
+        z-index: 9;
+        font-size: 20px;
+        }
+      .aboutbotton1 {
+        position: fixed;
+        left: 450px;
+        top: 683px;
+        width: 150px;
+        height: 40px;
+        color: #3a3939;
+        font-weight: normal;
+        background-color: transparent;
+        font-family: sans-serif;
+        border: none;
+        cursor: pointer;
+        z-index: 9;
+        font-size: 20px;
+      }
+      .aboutbotton2 {
+        position: fixed;
+        left: 600px;
+        top: 683px;
+        width: 150px;
+        height: 40px;
+        color: #3a3939;
+        font-weight: normal;
+        background-color: transparent;
+        font-family: sans-serif;
+        border: none;
+        cursor: pointer;
+        z-index: 9;
+        font-size: 20px;
+      }
+      .aboutbotton3 {
+        position: fixed;
+        left: 750px;
+        top: 683px;
+        width: 150px;
+        height: 40px;
+        color: #3a3939;
+        font-weight: normal;
+        background-color: transparent;
+        font-family: sans-serif;
+        border: none;
+        cursor: pointer;
+        z-index: 9;
+        font-size: 20px;
+      }
+      .aboutbotton4 {
+        position: fixed;
+        left: 900px;
+        top: 683px;
+        width: 150px;
+        height: 40px;
+        color: #3a3939;
+        font-weight: normal;
+        background-color: transparent;
+        font-family: sans-serif;
+        border: none;
+        cursor: pointer;
+        z-index: 9;
+        font-size: 20px;
+      }
